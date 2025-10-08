@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background: rgb(255, 220, 156);
+}
+.text{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    margin-top: 40px;
+    margin-left: 100px;
+}
+.text ul li{
+    margin-top: 10px;
+    margin-left: 20px;
+    font-size: 21px;
+}
+.ort{
+    width: 100px;
+    height: 30px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-top: 240px;
+    margin-left: 570px;
+    background: rgb(255, 189, 67);
+}
+.ort a{
+    text-decoration-line: none;
+    color: black;
+}
